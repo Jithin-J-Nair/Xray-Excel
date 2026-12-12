@@ -1,0 +1,62 @@
+name: Bug report
+description: A defect in scanning, preview, apply, export, or the interface.
+title: "fix: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search open issues first. Do not paste secrets, credentials, connection strings, or personal data. Do not attach a real workbook that contains private or financial information.
+
+        Suspected vulnerabilities go to **Report a vulnerability**, not this form.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: What you expected, and what the app did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Private (on this device)
+        - Server
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: input_kind
+    attributes:
+      label: File kind
+      description: Extension only, such as xlsx or csv. Do not attach the file if it contains private data.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js version, and whether PostgreSQL and LibreOffice were involved.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues.
+          required: true
+        - label: This report contains no secrets, credentials, or personal data.
+          required: true
