@@ -7,6 +7,10 @@ Scan messy Excel workbooks for structural problems, preview every fix, and downl
 [![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 [![CI](https://github.com/Jithin-J-Nair/Xray-Excel/actions/workflows/ci.yml/badge.svg)](https://github.com/Jithin-J-Nair/Xray-Excel/actions/workflows/ci.yml)
 
+**Live demo:** [https://xray-excel.vercel.app](https://xray-excel.vercel.app) (the hosted demo is access-protected)
+
+![X-RAY://EXCEL landing page](docs/screenshot.png)
+
 **Language / 言語:** [English](README.md) · [日本語](README.ja.md)
 
 This repository is bilingual. The interface has an EN / JP toggle, and the scanner includes a Japan hygiene pack for spaces, full-width characters, and dates or numbers stored as text.
